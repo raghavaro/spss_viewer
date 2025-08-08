@@ -1,0 +1,5 @@
+streamlit
+pyreadstat
+pandas
+numpy
+plotly
